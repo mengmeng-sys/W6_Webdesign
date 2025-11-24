@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GrandStay Hotel - Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+      <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Header Section -->
+        <header class="header">
+            <div class="header-left">
+                <h1>GrandStay Hotel Dashboard</h1>
+            </div>
+            <div class="header-right">
+                <div class="search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search guests, bookings...">
+                </div>
+                <div class="user-profile">
+                    <div class="user-avatar">HM</div>
+                    <span>Hotel Manager</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="logo">
+                <h2><i class="fas fa-hotel"></i> GrandStay</h2>
+            </div>
+            <ul class="nav-links">
+                <li class="active"><i class="fas fa-home"></i> Dashboard</li>
+                <li><i class="fas fa-bed"></i> Rooms</li>
+                <li><i class="fas fa-calendar-check"></i> Bookings</li>
+                <li><i class="fas fa-users"></i> Guests</li>
+                <li><i class="fas fa-chart-bar"></i> Analytics</li>
+                <li><i class="fas fa-percentage"></i> Promotions</li>
+                <li><i class="fas fa-cog"></i> Settings</li>
+            </ul>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Welcome Card -->
+            <div class="card welcome-card">
+                <div class="welcome-text">
+                    <h3>Welcome back, Hotel Manager!</h3>
+                    <p>You've achieved 78% of your occupancy goal this week! Keep it up!</p>
+                    <div class="progress-bar">
+                        <div class="progress"></div>
+                    </div>
+                    <p>Current Occupancy: 78% / 100%</p>
+                </div>
+                <div class="welcome-image">
+                    <i class="fas fa-hotel"></i>
+                </div>
+            </div>
+
+            <!-- Stats Cards -->
+            <div class="card stats-card">
+                <div class="card-header">
+                    <div class="card-title">Total Revenue</div>
+                    <div class="card-more"><i class="fas fa-ellipsis-h"></i></div>
+                </div>
+                <div class="stat-value">$28.5K</div>
+                <div class="stat-label">+15.3% from last month</div>
+            </div>
+
+            <div class="card stats-card">
+                <div class="card-header">
+                    <div class="card-title">Bookings</div>
+                    <div class="card-more"><i class="fas fa-ellipsis-h"></i></div>
+                </div>
+                <div class="stat-value">142</div>
+                <div class="stat-label">+12.7% from last month</div>
+            </div>
+
+            <!-- Rooms Card -->
+            <div class="card products-card">
+                <div class="card-header">
+                    <div class="card-title">Available Rooms</div>
+                    <div class="card-more">View All <i class="fas fa-arrow-right"></i></div>
+                </div>
+                <div class="products-grid">
+                    <div class="product-item">
+                        <div class="product-image">
+                            <i class="fas fa-bed"></i>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-name">Deluxe King Room</div>
+                            <div class="product-price">$189/night</div>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <i class="fas fa-couch"></i>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-name">Executive Suite</div>
+                            <div class="product-price">$299/night</div>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <i class="fas fa-swimming-pool"></i>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-name">Pool View Room</div>
+                            <div class="product-price">$159/night</div>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-name">Family Suite</div>
+                            <div class="product-price">$249/night</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Occupancy Card -->
+            <div class="card sales-card">
+                <div class="card-header">
+                    <div class="card-title">Weekly Occupancy</div>
+                    <div class="card-more"><i class="fas fa-ellipsis-h"></i></div>
+                </div>
+                <div class="sales-chart">
+                    <div class="chart-bar" style="height: 75%">
+                        <div class="chart-bar-label">Mon</div>
+                    </div>
+                    <div class="chart-bar" style="height: 82%">
+                        <div class="chart-bar-label">Tue</div>
+                    </div>
+                    <div class="chart-bar" style="height: 90%">
+                        <div class="chart-bar-label">Wed</div>
+                    </div>
+                    <div class="chart-bar" style="height: 85%">
+                        <div class="chart-bar-label">Thu</div>
+                    </div>
+                    <div class="chart-bar" style="height: 95%">
+                        <div class="chart-bar-label">Fri</div>
+                    </div>
+                    <div class="chart-bar" style="height: 88%">
+                        <div class="chart-bar-label">Sat</div>
+                    </div>
+                    <div class="chart-bar" style="height: 70%">
+                        <div class="chart-bar-label">Sun</div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

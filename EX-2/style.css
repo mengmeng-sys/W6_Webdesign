@@ -1,0 +1,67 @@
+.container{
+ display: grid;
+ grid-template-columns:repeat(5,1fr);
+ grid-template-rows: repeat(2,1fr);
+ background-color: rgb(255, 255, 255);
+ gap: 1em;
+}
+.card{
+ border-radius: 15px;
+ padding:0.8em;
+ display: flex;
+ flex-direction: column;
+ background-color: rgb(33, 111, 111);
+}
+.span-card1{
+ padding:0.8em;
+  border-radius: 15px;
+ display: flex;
+ flex-direction: column;
+ background-color: chocolate;
+ grid-column: 1/3;
+
+}
+.span-card2{
+ padding:0.8em;
+ border-radius: 15px;
+ display: flex;
+ flex-direction: column;
+ background-color: brown;
+ grid-column: 2/4;
+}
+button{
+ margin-top:auto;
+ border-radius: 15px;
+ padding: 5px;
+ color: white;
+ background-color: rgb(57, 57, 57);
+}
+.semi-sbox{
+ border-radius: 10px;
+ height:160px;
+ width:100%;
+ background-color:grey;
+
+}
+.semi-box{
+ height:200px;
+ width: 100%;
+ background-color: lightgray;
+ border-radius: 10px;
+}
+.sboldtext{
+ margin-top: 2em;
+ font-weight: 1000;
+}
+.sboldtext,.fboldtext{
+ font-size: 20px;
+}
+.fboldtext{
+ margin-top: 2em;
+ font-weight: 1000;
+}
+.paragraphs,.paragraphf{
+ margin-top: 3em;
+ margin-bottom: 2em;
+ color: rgb(255, 255, 255);
+}
